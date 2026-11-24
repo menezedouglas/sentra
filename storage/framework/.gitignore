@@ -1,6 +1,7 @@
 compiled.php
 config.php
 down
+dados-criminais-import.lock
 events.scanned.php
 lsp-*.php
 maintenance.php

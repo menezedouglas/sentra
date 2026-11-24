@@ -2,6 +2,11 @@
 
 return [
 
+    'mapbox' => [
+        'public_token' => env('MAPBOX_PUBLIC_TOKEN'),
+        'style' => 'mapbox://styles/mapbox/light-v11',
+    ],
+
     /*
     |--------------------------------------------------------------------------
     | Third Party Services
